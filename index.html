@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html data-bs-theme="auto">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tabella</title>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="/admin/js/script.js" defer></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar container">
+        <div class="logo"><img src="logo.png" alt="" /></div>
+        <div class="navbuttons">
+          <a href="" class="btn btn-warning">prova1</a>
+          <a href="" class="btn btn-warning">prova2</a>
+        </div>
+        <div class="extrabuttons">
+          <a href="" class="btn btn-warning">Extra</a>
+          <a href="" class="btn btn-warning">Extra2</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container">
+      <!-- Campo password per sbloccare -->
+      <section id="loginSection" class="shadow-lg p-3 mb-5 bg-body rounded">
+        <h2>Accesso amministratore</h2>
+        <input
+          id="adminPwd"
+          class="form-control"
+          type="password"
+          placeholder="Inserisci password"
+        />
+        <button id="btnLogin" class="btn btn-success mt-2">Accedi</button>
+        <p id="loginMsg" class="text-danger mt-2"></p>
+      </section>
+
+      <!-- Sezioni nascoste finché non si fa login -->
+      <section
+        id="sezioneModifica"
+        class="shadow-lg p-3 mb-5 bg-body rounded d-none"
+      >
+        ...
+      </section>
+
+      <section
+        id="sezioneTabella"
+        class="shadow-lg p-3 mb-5 bg-body rounded d-none"
+      >
+        ...
+      </section>
+
+      <section
+        id="sezioneStorico"
+        class="shadow-lg p-3 mb-5 bg-body rounded d-none"
+      >
+        ...
+      </section>
+    </main>
+
+    <footer></footer>
+  </body>
+</html>

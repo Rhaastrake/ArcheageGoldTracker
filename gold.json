@@ -1,0 +1,49 @@
+{
+    "totale_generale": 0,
+    "totale_cassa": -400,
+    "spese": [
+        {
+            "settimana": "2025-W41",
+            "data": "2025-10-12",
+            "descrizione": "culo",
+            "importo": 200
+        },
+        {
+            "settimana": "2025-W41",
+            "data": "2025-10-12",
+            "descrizione": "cazzo",
+            "importo": 200
+        }
+    ],
+    "log": [
+        {
+            "data": "2025-10-12 23:09:36",
+            "settimana": "2025-W41",
+            "azione": "rimuovi",
+            "utente": "ADMIN",
+            "importo": 200,
+            "descrizione": "culo"
+        },
+        {
+            "data": "2025-10-12 23:14:40",
+            "settimana": "2025-W41",
+            "azione": "rimuovi",
+            "utente": "ADMIN",
+            "importo": 200,
+            "descrizione": "cazzo"
+        }
+    ],
+    "settimana_1": {
+        "totale_settimanale": 0
+    },
+    "settimana_2": {
+        "totale_settimanale": 0
+    },
+    "settimana_3": {
+        "totale_settimanale": 0
+    },
+    "settimana_4": {
+        "totale_settimanale": 0
+    },
+    "2025-W41": []
+}

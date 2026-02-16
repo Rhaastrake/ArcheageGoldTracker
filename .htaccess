@@ -1,0 +1,12 @@
+# Blocca l'accesso al file gold.json
+<Files "gold.json">
+    Require all denied
+</Files>
+
+# Opzionale: blocca anche l'elenco delle directory
+Options -Indexes
+
+# Opzionale: blocca tutti i file .json
+# <FilesMatch "\.json$">
+#     Require all denied
+# </FilesMatch>

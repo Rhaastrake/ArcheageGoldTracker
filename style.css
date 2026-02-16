@@ -1,0 +1,46 @@
+:root {
+  --header-min-height: 10vh;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: rgb(61, 70, 70);
+}
+
+input,
+button {
+  margin: 5px;
+}
+
+h2 {
+  margin-top: 25px;
+}
+
+.logo img {
+  height: calc(var(--header-min-height) - 20px);
+  max-width: auto;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+header {
+  background-color: rgb(172, 160, 160);
+  max-height: var(--header-min-height);
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  justify-content: space-between;
+}
+
+section {
+  padding: 15px;
+  margin: 15px;
+}
